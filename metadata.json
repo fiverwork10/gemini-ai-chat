@@ -1,0 +1,5 @@
+{
+  "name": "Gemini AI Chat",
+  "description": "An advanced AI assistant powered by Google Gemini. It features a sleek, responsive interface with real-time streaming responses, chat history, and a visually appealing 'AI typing' animation.",
+  "requestFramePermissions": []
+}
